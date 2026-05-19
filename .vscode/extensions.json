@@ -23,6 +23,7 @@
         "mhutchie.git-graph",
         "ms-vscode.powershell",
         "detachhead.basedpyright",
-        "ms-vscode-remote.vscode-remote-extensionpack"
+        "ms-vscode-remote.vscode-remote-extensionpack",
+        "ms-toolsai.jupyter-renderers"
     ]
 }
